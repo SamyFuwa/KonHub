@@ -1,4 +1,4 @@
-<p align="center"><img src="media/hero.jpg" alt="KonHub VR:無料のVRChatおともアプリ" width="820"></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=XQazTs0iQXk"><img src="media/youtube_ja.jpg" alt="KonHub VR:無料のVRChatおともアプリ" width="820"></a></p>
 
 <h1 align="center">KonHub VR</h1>
 
@@ -13,7 +13,7 @@
 **VRChatのおともアプリ(無料)。** VRChatまわりでよく使うものを、かわいいウィンドウひとつとVRの手首メニューにまとめました。たくさんのアプリの代わりに、小さなキツネが一匹 🦊
 
 <p align="center"><img src="media/preview.gif" alt="KonOverlay:VRの手首メニュー" width="640"><br>
-<a href="https://github.com/SamyFuwa/KonHub/raw/main/media/trailer_ja.mp4"><b>▶ トレーラー(2:07・MP4・9 MB)</b></a></p>
+<a href="https://www.youtube.com/watch?v=XQazTs0iQXk"><b>▶ YouTubeでトレーラーを見る</b></a></p>
 
 ## できること
 
