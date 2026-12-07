@@ -13,7 +13,7 @@
 **VRChatのおともアプリ(無料)。** VRChatまわりでよく使うものを、かわいいウィンドウひとつとVRの手首メニューにまとめました。たくさんのアプリの代わりに、小さなキツネが一匹 🦊
 
 <p align="center"><img src="media/preview.gif" alt="KonOverlay:VRの手首メニュー" width="640"><br>
-<a href="media/trailer_ja.mp4"><b>▶ トレーラーを見る(2:07)</b></a></p>
+<a href="https://github.com/SamyFuwa/KonHub/raw/main/media/trailer_ja.mp4"><b>▶ トレーラー(2:07・MP4・9 MB)</b></a></p>
 
 ## できること
 

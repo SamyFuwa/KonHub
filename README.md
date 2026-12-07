@@ -13,7 +13,7 @@
 **Your VRChat companion app, free.** KonHub brings together everything you use around VRChat in one cute window, plus a menu on your wrist inside VR. One little fox 🦊 instead of a dozen different apps.
 
 <p align="center"><img src="media/preview.gif" alt="KonOverlay, the KonHub menu on your wrist in VR" width="640"><br>
-<a href="media/trailer_en.mp4"><b>▶ Watch the trailer (2:07)</b></a></p>
+<a href="https://github.com/SamyFuwa/KonHub/raw/main/media/trailer_en.mp4"><b>▶ Trailer (2:07, MP4 · 9 MB)</b></a></p>
 
 ## What it does
 
